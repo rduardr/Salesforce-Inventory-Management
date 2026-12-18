@@ -87,17 +87,3 @@ Representa cada item individual incluído em uma solicitação. Permite que uma 
 |---|---|---|
 | Request Item | Request | Master-Detail |
 | Request Item | Item | Lookup |
-
-### Justificativas dos relacionamentos
-
-**Request Item → Request**
-
-<!-- Explicar a escolha do relacionamento Master-Detail e suas implicações. -->
-
-**Request Item → Item**
-
-<!-- Explicar a escolha do relacionamento Lookup e suas implicações. -->
-
-## 5. Observações de Modelagem
-
-<!-- Adicionar decisões de modelagem, campos adicionais relevantes e limitações conhecidas. -->
