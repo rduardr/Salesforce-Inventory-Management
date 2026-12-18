@@ -12,7 +12,7 @@ O principal objetivo é utilizar os conhecimentos que possuo atualmente sobre a 
 
 ## Problema de Negócio
 
-A ideia para este projeto surgiu a partir de um curso de Análise de Negócios que realizei em 2024. Durante o curso, foi apresentado um cenário de uma empresa que não possuía um gerenciamento de estoque de materiais internos e solicitações de materiais de consumo e ativos entre departamentos. 
+A ideia para este projeto surgiu a partir de um curso de Análise de Negócios que realizei em 2024. Durante o curso, foi apresentado um cenário de uma empresa que não possuía um gerenciamento de estoque de materiais internos e solicitações de materiais de consumo e ativos entre departamentos.
 
 Os processos eram bastante manuais, sem controle centralizado e com informações distribuídas entre diferentes ferramentas, como e-mail, Microsoft Teams e WhatsApp.
 
@@ -25,71 +25,74 @@ Este projeto busca solucionar esses desafios por meio de uma solução centraliz
 - Impedir solicitações que ultrapassem a quantidade disponível.
 - Acompanhar informações relacionadas ao estoque e às solicitações.
 
-
 ## Principais Funcionalidades
 
-### Gerenciamento de Itens
+### 1. Gerenciamento de Itens
 
 - Cadastro e gerenciamento de itens.
-  <img width="902" height="458" alt="image" src="https://github.com/user-attachments/assets/5cec3eb6-fab8-42f3-aea6-5668ff36a5ee" />
 - Tipos de registro separados para Consumíveis e Ativos.
-  <img width="802" height="377" alt="image" src="https://github.com/user-attachments/assets/943d2e1d-6c13-435f-9a70-87eddd95b695" />
+- Layouts de página específicos para cada tipo de registro.
 - Regras de validação de dados.
-  <img width="808" height="570" alt="image" src="https://github.com/user-attachments/assets/a7c0ab4f-7df4-4ad0-a788-570fdf4d7465" />
+- Prevenção de registros duplicados.
 
+**Imagens:**
 
-### Gerenciamento de Solicitações
+<!-- Adicionar imagens de cadastro, Record Types e validações -->
+
+### 2. Gerenciamento de Solicitações
 
 - Criação de solicitações internas.
-  <img width="782" height="462" alt="image" src="https://github.com/user-attachments/assets/f33df627-b692-44e9-8fda-73bd4a74d8a6" />
 - Associação de múltiplos itens a uma única solicitação.
-  <img width="887" height="384" alt="image" src="https://github.com/user-attachments/assets/1ae01dfa-5bc6-4563-aa66-c12189c5801d" />
+- Acompanhamento das solicitações.
 - Processo de aprovação baseado no valor da solicitação.
-  <img width="870" height="484" alt="image" src="https://github.com/user-attachments/assets/d5ee91b9-3fb4-4ce2-aae6-1e9783e29a73" />
 
+**Imagens:**
 
-### Processo de Aprovação
+<!-- Adicionar imagens de Request e Request Item -->
+
+### 3. Processo de Aprovação
 
 - Envio de solicitações para aprovação.
-  <img width="1326" height="371" alt="image" src="https://github.com/user-attachments/assets/a1298d2a-9116-448d-831d-3905a0beacb7" />
 - Direcionamento das aprovações com base na hierarquia de gestores.
-  <img width="888" height="412" alt="image" src="https://github.com/user-attachments/assets/0f8ae02d-f4be-4eb6-aa50-dae31cbddd67" />
 - Fluxos de aprovação e rejeição.
-  <img width="1125" height="497" alt="image" src="https://github.com/user-attachments/assets/f8f43400-e33c-44e3-8a06-c4b115dc85b9" />
 - Histórico de aprovações.
-  <img width="858" height="323" alt="image" src="https://github.com/user-attachments/assets/94759f44-e79d-420b-8d8b-9a3e5d4edf4c" />
 
+**Imagens:**
 
-### Automações de Estoque
+<!-- Adicionar imagens do Approval Process -->
 
-- Baixa automática do estoque quando um item solicitado é confirmado.
-  <img width="971" height="437" alt="image" src="https://github.com/user-attachments/assets/7a6d2f94-f30d-48b4-8621-0da9c94cbb42" />
-- Validação da disponibilidade de estoque e bloqueio.
-  <img width="877" height="480" alt="image" src="https://github.com/user-attachments/assets/6e2f8e44-dde6-4ac4-b670-a83a6ead04db" />
-  
+### 4. Automações de Estoque
 
-### Gerenciamento de Acessos
+- Baixa automática do estoque quando um item solicitado é confirmado/entregue.
+- Validação da disponibilidade de estoque.
+- Bloqueio da entrega quando a quantidade solicitada ultrapassa o estoque disponível.
+- Alertas de estoque mínimo para materiais de consumo.
+
+**Imagens:**
+
+<!-- Adicionar imagens dos Flows -->
+
+### 5. Gerenciamento de Acessos
 
 - Separação de responsabilidades entre Solicitantes, Tesoureiros e Aprovadores.
-  <img width="1071" height="237" alt="image" src="https://github.com/user-attachments/assets/74499c96-f6b3-4daf-be65-d0acffc1cb59" />
 - Configuração de Perfis e Permission Sets.
-  <img width="1113" height="381" alt="image" src="https://github.com/user-attachments/assets/cf51a632-cea7-49c2-81c1-6c5c38d4f8c1" />
 - Configuração de Field-Level Security (FLS).
-  <img width="1087" height="477" alt="image" src="https://github.com/user-attachments/assets/e077ab85-b2ec-442d-b450-682c2ae824d1" />
 - Controle de acesso a objetos e registros.
-  <img width="877" height="483" alt="image" src="https://github.com/user-attachments/assets/8a4bf4d7-1309-44b6-ab64-94da9990c95b" />
 
-### Relatórios e Dashboards
+**Imagens:**
+
+<!-- Adicionar imagens de Profiles, Permission Sets, Sharing e Role Hierarchy -->
+
+### 6. Relatórios e Dashboards
 
 - Acompanhamento do estoque.
-  <img width="1353" height="509" alt="image" src="https://github.com/user-attachments/assets/baaeea4d-3375-4793-aa49-e33658feb88f" />
 - Monitoramento das solicitações.
-  <img width="1346" height="512" alt="image" src="https://github.com/user-attachments/assets/242ac6a1-b520-418f-84e3-17c741eec433" />
 - Visualização dos níveis de estoque.
-  <img width="1350" height="508" alt="image" src="https://github.com/user-attachments/assets/f0f05244-59aa-4dcf-99ee-3c0318bd1436" />
 - Indicadores operacionais.
-  <img width="1353" height="548" alt="image" src="https://github.com/user-attachments/assets/d23e0d3c-89a8-4225-9b60-22c1ef21b5ad" />
 
+**Imagens:**
+
+<!-- Adicionar imagens dos relatórios e dashboards -->
 
 ## Modelo de Dados
 
@@ -103,20 +106,37 @@ A solução é estruturada em torno de três objetos personalizados:
 
 O modelo de dados separa os registros de estoque das transações de solicitação, permitindo que uma única solicitação contenha múltiplos itens.
 
+Para mais detalhes sobre os objetos, campos e relacionamentos, consulte a [documentação do modelo de dados](docs/01-modelo-de-dados.md).
+
+## Documentação Técnica
+
+O projeto também possui documentação técnica detalhando as configurações e decisões de implementação realizadas na plataforma Salesforce.
+
+| Documentação | Conteúdo |
+|---|---|
+| [Modelo de Dados](docs/01-modelo-de-dados.md) | Objetos, campos, Record Types e relacionamentos. |
+| [Processo de Aprovação](docs/02-processo-de-aprovacao.md) | Critérios, direcionamento, participantes e etapas de aprovação. |
+| [Automações e Flows](docs/03-automacoes-flows.md) | Lógica e funcionamento das automações desenvolvidas. |
+| [Segurança e Permissões](docs/04-seguranca-e-permissoes.md) | OWD, Role Hierarchy, Sharing Rules, Profiles e Permission Sets. |
+| [Validações e Duplicidade](docs/05-validacoes-e-duplicidade.md) | Validation Rules, Matching Rules e Duplicate Rules. |
+| [Relatórios e Dashboards](docs/06-relatorios-e-dashboards.md) | Relatórios, indicadores e visualizações desenvolvidas. |
+
 ## Recursos e Tecnologias Salesforce
 
-- Objetos Personalizados (Custom Objects)
-- Campos e Relacionamentos Personalizados
-- Tipos de Registro (Record Types)
-- Layouts de Página (Page Layouts)
-- Regras de Validação (Validation Rules)
-- Gerenciamento de Duplicidade (Duplicate Management)
-- Salesforce Flow
-- Processos de Aprovação (Approval Processes)
-- Perfis (Profiles)
-- Permission Sets
-- Field-Level Security (FLS)
-- Relatórios e Dashboards
+- Objetos Personalizados (Custom Objects).
+- Campos e Relacionamentos Personalizados.
+- Tipos de Registro (Record Types).
+- Layouts de Página (Page Layouts).
+- Regras de Validação (Validation Rules).
+- Gerenciamento de Duplicidade (Duplicate Management).
+- Salesforce Flow.
+- Processos de Aprovação (Approval Processes).
+- Perfis (Profiles).
+- Permission Sets.
+- Field-Level Security (FLS).
+- Organization-Wide Defaults (OWD).
+- Role Hierarchy e Sharing Rules.
+- Relatórios e Dashboards.
 
 ## Melhorias Futuras
 
@@ -136,11 +156,13 @@ Este projeto tem como principal objetivo colocar em prática os conhecimentos ad
 A intenção é continuar evoluindo tecnicamente e, futuramente, revisitar este projeto para implementar melhorias e desenvolver novas funcionalidades.
 
 Este repositório documenta a primeira versão (V1) da solução Inventory Management.
-A versão atual tem como foco o gerenciamento de estoque, solicitações internas, processos de aprovação e automação simples de movimentações de estoque.
+
+A versão atual tem como foco o gerenciamento de estoque, solicitações internas, processos de aprovação e automação de movimentações de estoque.
+
 Funcionalidades relacionadas a controle financeiro, compras externas e integração com sistemas ERP estão fora do escopo desta versão inicial.
 
 ## Autor
 
-_Carlos Eduardo Muniz_
+**Carlos Eduardo Muniz**
 
 _Desenvolvido como projeto pessoal de portfólio Salesforce, com o objetivo de aprofundar conhecimentos práticos em administração da plataforma, automação de processos e gerenciamento de processos de negócio._
