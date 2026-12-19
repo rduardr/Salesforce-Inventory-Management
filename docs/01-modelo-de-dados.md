@@ -39,9 +39,6 @@ O objeto possui dois Record Types: **Consumable** e **Asset**, cada um com seu p
 | Category | Categoria do material, como Hardware, Móveis ou Material de Escritório. |
 | Storage Location | Local de armazenamento do item, quando aplicável. |
 
-### Regras de validação
-
-<!-- Adicionar nome, fórmula e finalidade de cada Validation Rule. -->
 
 ## 2. Objeto Request
 
@@ -57,9 +54,6 @@ Representa as solicitações internas realizadas pelos colaboradores. Centraliza
 | Justification | Justificativa apresentada pelo solicitante. |
 | Total Amount | Valor total da solicitação, calculado a partir dos valores dos Request Items relacionados. |
 
-### Regras de validação
-
-<!-- Adicionar nome, fórmula e finalidade de cada Validation Rule. -->
 
 ## 3. Objeto Request Item
 
@@ -72,14 +66,11 @@ Representa cada item individual incluído em uma solicitação. Permite que uma 
 | Request | Relacionamento Master-Detail com Request. |
 | Item | Relacionamento Lookup com Item. |
 | Quantity | Quantidade solicitada. |
-| Status | Situação individual do item, como Pending, Approved, Stock Pending, Delivered ou Cancelled. |
+| Status | Situação individual do item, como Pendente, Aprovado, Estoque pendente, Entregue ou Cancelado. |
 | Notes | Observações adicionais preenchidas pelo solicitante. |
 | Cost | Valor associado ao item, preenchido pelo responsável pelo atendimento. |
 | Internal Comment | Comentário interno preenchido pelo responsável pelo atendimento, quando necessário. |
 
-### Regras de validação
-
-<!-- Adicionar nome, fórmula e finalidade de cada Validation Rule. -->
 
 ## 4. Relacionamentos
 
