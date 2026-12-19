@@ -33,11 +33,6 @@ Este projeto busca solucionar esses desafios por meio de uma solução centraliz
 - Tipos de registro separados para Consumíveis e Ativos.
 - Layouts de página específicos para cada tipo de registro.
 - Regras de validação de dados.
-- Prevenção de registros duplicados.
-
-**Imagens:**
-
-<!-- Adicionar imagens de cadastro, Record Types e validações -->
 
 ### 2. Gerenciamento de Solicitações
 
@@ -46,20 +41,12 @@ Este projeto busca solucionar esses desafios por meio de uma solução centraliz
 - Acompanhamento das solicitações.
 - Processo de aprovação baseado no valor da solicitação.
 
-**Imagens:**
-
-<!-- Adicionar imagens de Request e Request Item -->
-
 ### 3. Processo de Aprovação
 
 - Envio de solicitações para aprovação.
 - Direcionamento das aprovações com base na hierarquia de gestores.
 - Fluxos de aprovação e rejeição.
 - Histórico de aprovações.
-
-**Imagens:**
-
-<!-- Adicionar imagens do Approval Process -->
 
 ### 4. Automações de Estoque
 
@@ -68,10 +55,6 @@ Este projeto busca solucionar esses desafios por meio de uma solução centraliz
 - Bloqueio da entrega quando a quantidade solicitada ultrapassa o estoque disponível.
 - Alertas de estoque mínimo para materiais de consumo.
 
-**Imagens:**
-
-<!-- Adicionar imagens dos Flows -->
-
 ### 5. Gerenciamento de Acessos
 
 - Separação de responsabilidades entre Solicitantes, Tesoureiros e Aprovadores.
@@ -79,20 +62,13 @@ Este projeto busca solucionar esses desafios por meio de uma solução centraliz
 - Configuração de Field-Level Security (FLS).
 - Controle de acesso a objetos e registros.
 
-**Imagens:**
-
-<!-- Adicionar imagens de Profiles, Permission Sets, Sharing e Role Hierarchy -->
-
 ### 6. Relatórios e Dashboards
 
 - Acompanhamento do estoque.
 - Monitoramento das solicitações.
 - Visualização dos níveis de estoque.
 - Indicadores operacionais.
-
-**Imagens:**
-
-<!-- Adicionar imagens dos relatórios e dashboards -->
+  
 
 ## Modelo de Dados
 
