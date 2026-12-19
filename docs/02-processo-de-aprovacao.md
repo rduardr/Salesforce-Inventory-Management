@@ -22,13 +22,11 @@ Uma Request poderá ser encaminhada ao processo de aprovação quando seu valor 
 
 O direcionamento é realizado para o Manager do proprietário da Request.
 
-<!-- Adicionar os critérios de entrada configurados no Approval Process. -->
 
 ## 3. Direcionamento e Autorização
 
 A submissão para aprovação foi restringida aos usuários autorizados da área de Operations, utilizando a configuração Initial Submitters do Approval Process.
 
-<!-- Documentar configurações adicionais de direcionamento, aprovadores e hierarquia. -->
 
 ## 4. Etapas do Processo
 
@@ -38,24 +36,22 @@ A submissão para aprovação foi restringida aos usuários autorizados da área
 4. O processo direciona a solicitação ao Manager do proprietário da Request.
 5. O aprovador analisa e aprova ou rejeita a solicitação.
 
-<!-- Ajustar a sequência caso o processo configurado tenha etapas adicionais. -->
 
 ## 5. Ações do Processo
 
 | Situação | Ação |
 |---|---|
-| Aprovação | <!-- Descrever atualizações de campos e ações. --> |
-| Rejeição | <!-- Descrever atualizações de campos e ações. --> |
-| Envio | <!-- Descrever ações executadas na submissão. --> |
+| Aprovação | O status da Request é alterado para "Aprovado". |
+| Rejeição | O status da Request é alterado para "Reprovado". |
+| Envio | Uma notificação é enviada ao Manager do proprietário da Request e um processo de aprovação é criado. |
 
 ## 6. Histórico de Aprovação
 
 O histórico de aprovação permite acompanhar as decisões realizadas durante o processo.
 
-<!-- Adicionar imagem e descrever informações disponíveis no Approval History. -->
+<img width="878" height="492" alt="image" src="https://github.com/user-attachments/assets/0e0cb562-152b-4cc5-b1c1-ec6d923fa6fe" />
+
 
 ## 7. Observações
 
 Alertas de e-mail não foram configurados nesta versão por escolha de escopo.
-
-<!-- Adicionar limitações conhecidas e possíveis melhorias futuras. -->
