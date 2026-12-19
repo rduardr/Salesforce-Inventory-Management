@@ -18,12 +18,18 @@ O objeto possui dois Record Types: **Consumable** e **Asset**, cada um com seu p
 
 ### Record Type: Consumable
 
+<img width="893" height="369" alt="image" src="https://github.com/user-attachments/assets/789a203a-9aa1-412e-a997-1f4d4bc20dbb" />
+
+
 | Campo | Descrição |
 |---|---|
 | Stock Quantity | Quantidade atual disponível em estoque. |
 | Minimum Stock | Quantidade mínima definida para o item. |
 
 ### Record Type: Asset
+
+<img width="901" height="451" alt="image" src="https://github.com/user-attachments/assets/75226278-87f0-482f-b208-cdd431f78530" />
+
 
 | Campo | Descrição |
 |---|---|
@@ -42,6 +48,8 @@ O objeto possui dois Record Types: **Consumable** e **Asset**, cada um com seu p
 
 ## 2. Objeto Request
 
+<img width="869" height="484" alt="image" src="https://github.com/user-attachments/assets/5bce4df1-8710-4b61-a0a2-a5e909a1671d" />
+
 Representa as solicitações internas realizadas pelos colaboradores. Centraliza as informações gerais da requisição, permitindo acompanhar seu andamento, processo de aprovação e atendimento.
 
 ### Campos relevantes
@@ -56,6 +64,8 @@ Representa as solicitações internas realizadas pelos colaboradores. Centraliza
 
 
 ## 3. Objeto Request Item
+
+<img width="894" height="431" alt="image" src="https://github.com/user-attachments/assets/c999c2c8-5e9f-4373-a9ce-6e17aa9563af" />
 
 Representa cada item individual incluído em uma solicitação. Permite que uma mesma Request contenha diferentes materiais, com quantidades e status de atendimento independentes.
 
