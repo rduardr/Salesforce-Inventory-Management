@@ -137,6 +137,51 @@ A versão atual tem como foco o gerenciamento de estoque, solicitações interna
 
 Funcionalidades relacionadas a controle financeiro, compras externas e integração com sistemas ERP estão fora do escopo desta versão inicial.
 
+## Fluxo do processo
+
+Abaixo segue uma instrução simples para exemplificar o comportamento padrão do sistema:
+
+1. O usuário solicitante acessa o objeto Request para criar uma nova solicitação.
+2. Preenche os campos necessários da Request e adiciona os Request Items, informando os dados de acordo com a demanda.
+3. Os itens disponíveis para seleção são previamente cadastrados pelo responsável pelo gerenciamento do estoque.
+4. O tesoureiro acessa a Request criada e realiza a conferência dos itens solicitados.
+5. O tesoureiro calcula os valores dos itens e preenche o campo Cost de cada Request Item.
+6. Solicitações cujo valor total ultrapassa o limite definido pela área de negócio (R$ 3.000,00) são encaminhadas para aprovação do gerente do setor.
+7. Quando necessária, a aprovação é recebida pelo gerente responsável, que analisa a solicitação e decide por sua aprovação ou recusa.
+8. Após a aprovação, quando aplicável, o tesoureiro fica responsável pela entrega física dos itens ao setor solicitante. Em seguida, atualiza o status de cada Request Item para Delivered, acionando automaticamente o Flow responsável pelo desconto da quantidade correspondente no estoque.
+9. O tesoureiro acompanha e atualiza os status individuais dos itens e, após o atendimento da solicitação, atualiza também o status da Request, conforme a situação final do atendimento.
+
+
+# Considerações e Limitações Conhecidas
+
+# Solicitação de Assets
+
+Uma das limitações identificadas está relacionada à solicitação de múltiplos Assets em uma mesma Request.
+
+Existe um cenário em que ativos do mesmo modelo podem ser solicitados diversas vezes, seja em uma mesma solicitação ou em solicitações diferentes. Por exemplo, notebooks de um mesmo modelo e fabricante podem ser requisitados para diferentes usuários.
+
+Nesses casos, embora o Item Name seja o mesmo, cada ativo possui um Serial Number próprio. A estrutura atual torna a identificação e a seleção desses registros pouco intuitivas, dificultando a criação e o acompanhamento das solicitações.
+
+# Consistência dos Status
+
+Outra limitação identificada está relacionada à atualização do status da Request.
+
+Atualmente, não existe uma validação que garanta a consistência entre o status geral da solicitação e os status individuais dos Request Items relacionados.
+
+Dessa forma, é possível alterar o status de uma Request para Delivered, Partially Fulfilled ou Cancelled sem que todos os itens estejam em situações compatíveis com o status definido. Isso permite, por exemplo, que uma solicitação seja marcada como concluída mesmo contendo itens ainda pendentes.
+
+
+## Escopo e Melhorias Futuras
+
+Além dos pontos mencionados, outras oportunidades de melhoria foram identificadas durante o desenvolvimento e os testes.
+
+Esses ajustes não foram implementados nesta versão, pois a decisão foi priorizar a conclusão e a entrega das funcionalidades inicialmente definidas, evitando a expansão contínua do escopo do projeto.
+
+O objetivo foi consolidar uma primeira versão funcional, documentando as limitações conhecidas e mantendo as melhorias identificadas como possibilidades de evolução futura.
+
+Essa abordagem permite encerrar a versão atual com um escopo definido, sem deixar de reconhecer os pontos que podem ser aprimorados em versões posteriores.
+
+
 ## Autor
 
 **Carlos Eduardo Muniz**
