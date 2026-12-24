@@ -1,6 +1,8 @@
 # 02. Processo de Aprovação
 
 ## Visão Geral
+<img width="1105" height="487" alt="image" src="https://github.com/user-attachments/assets/e237c9bd-3122-4ea7-82cb-72383823cc2e" />
+
 
 O processo de aprovação foi implementado no objeto Request, utilizando a funcionalidade nativa Approval Process do Salesforce.
 
