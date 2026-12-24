@@ -114,16 +114,6 @@ O projeto também possui documentação técnica detalhando as configurações e
 - Role Hierarchy e Sharing Rules.
 - Relatórios e Dashboards.
 
-## Melhorias Futuras
-
-Conforme avanço nos estudos sobre a plataforma, pretendo realizar melhorias, reformulações e até mesmo desenvolver uma nova versão do projeto, buscando soluções mais eficientes, otimizadas e intuitivas, como:
-
-- Gerenciamento de estoque por departamento.
-- Controle de orçamento por departamento.
-- Automação avançada do status das solicitações.
-- Processos de compras externas e reposição de estoque.
-- Integração com sistemas externos, como ERPs e bancos de dados.
-- Análises avançadas de estoque.
 
 ## Escopo do Projeto
 
