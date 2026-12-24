@@ -142,7 +142,7 @@ Abaixo segue uma instrução simples para exemplificar o comportamento padrão d
 9. O tesoureiro acompanha e atualiza os status individuais dos itens e, após o atendimento da solicitação, atualiza também o status da Request, conforme a situação final do atendimento.
 
 
-# Considerações e Limitações Conhecidas
+## Considerações e Limitações Conhecidas
 
 ## Solicitação de Assets
 
@@ -161,7 +161,7 @@ Atualmente, não existe uma validação que garanta a consistência entre o stat
 Dessa forma, é possível alterar o status de uma Request para Delivered, Partially Fulfilled ou Cancelled sem que todos os itens estejam em situações compatíveis com o status definido. Isso permite, por exemplo, que uma solicitação seja marcada como concluída mesmo contendo itens ainda pendentes.
 
 
-# Melhorias Futuras
+## Melhorias Futuras
 
 Além dos pontos mencionados, outras oportunidades de melhoria foram identificadas durante o desenvolvimento e os testes.
 
