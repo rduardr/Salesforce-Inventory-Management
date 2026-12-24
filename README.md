@@ -154,7 +154,7 @@ Abaixo segue uma instrução simples para exemplificar o comportamento padrão d
 
 # Considerações e Limitações Conhecidas
 
-# Solicitação de Assets
+## Solicitação de Assets
 
 Uma das limitações identificadas está relacionada à solicitação de múltiplos Assets em uma mesma Request.
 
@@ -162,7 +162,7 @@ Existe um cenário em que ativos do mesmo modelo podem ser solicitados diversas 
 
 Nesses casos, embora o Item Name seja o mesmo, cada ativo possui um Serial Number próprio. A estrutura atual torna a identificação e a seleção desses registros pouco intuitivas, dificultando a criação e o acompanhamento das solicitações.
 
-# Consistência dos Status
+## Consistência dos Status
 
 Outra limitação identificada está relacionada à atualização do status da Request.
 
@@ -171,7 +171,7 @@ Atualmente, não existe uma validação que garanta a consistência entre o stat
 Dessa forma, é possível alterar o status de uma Request para Delivered, Partially Fulfilled ou Cancelled sem que todos os itens estejam em situações compatíveis com o status definido. Isso permite, por exemplo, que uma solicitação seja marcada como concluída mesmo contendo itens ainda pendentes.
 
 
-## Escopo e Melhorias Futuras
+# Melhorias Futuras
 
 Além dos pontos mencionados, outras oportunidades de melhoria foram identificadas durante o desenvolvimento e os testes.
 
